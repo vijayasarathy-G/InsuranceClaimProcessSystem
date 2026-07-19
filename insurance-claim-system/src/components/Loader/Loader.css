@@ -1,0 +1,56 @@
+/* ===========================
+   LOADER CONTAINER
+=========================== */
+
+.loader-container {
+  width: 100%;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+}
+
+/* ===========================
+   SPINNER
+=========================== */
+
+.loader-spinner {
+  width: 58px;
+  height: 58px;
+  border: 6px solid #dbeafe;
+  border-top: 6px solid #2563eb;
+  border-right: 6px solid #60a5fa;
+  border-radius: 50%;
+  animation: spin .9s cubic-bezier(.5,0,.5,1) infinite;
+}
+
+/* ===========================
+   LOADING TEXT
+=========================== */
+
+.loader-text {
+  font-size: 17px;
+  font-weight: 600;
+  color: #2563eb;
+  letter-spacing: 0.5px;
+  animation: pulse 1.6s ease-in-out infinite;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 768px) {
+
+  .loader-spinner {
+    width: 48px;
+    height: 48px;
+  }
+
+  .loader-text {
+    font-size: 15px;
+  }
+
+}

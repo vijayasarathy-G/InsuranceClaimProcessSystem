@@ -1,0 +1,116 @@
+/* ===========================
+   COMMON BUTTON
+=========================== */
+
+.custom-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 8px;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+/* ===========================
+   PRIMARY
+=========================== */
+
+.primary {
+  background: #2563eb;
+  color: #fff;
+}
+
+.primary:hover {
+  background: #1d4ed8;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(37,99,235,0.35);
+}
+
+/* ===========================
+   SUCCESS
+=========================== */
+
+.success {
+  background: #16a34a;
+  color: #fff;
+}
+
+.success:hover {
+  background: #15803d;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(22,163,74,0.35);
+}
+
+/* ===========================
+   DANGER
+=========================== */
+
+.danger {
+  background: #dc2626;
+  color: #fff;
+}
+
+.danger:hover {
+  background: #b91c1c;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(220,38,38,0.35);
+}
+
+/* ===========================
+   WARNING
+=========================== */
+
+.warning {
+  background: #f59e0b;
+  color: #fff;
+}
+
+.warning:hover {
+  background: #d97706;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(245,158,11,0.35);
+}
+
+/* ===========================
+   OUTLINE
+=========================== */
+
+.outline {
+  background: transparent;
+  color: #2563eb;
+  border: 2px solid #2563eb;
+}
+
+.outline:hover {
+  background: #2563eb;
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* ===========================
+   DISABLED
+=========================== */
+
+.custom-btn:disabled {
+  background: #cbd5e1;
+  color: #64748b;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.custom-btn{
+    width:100%;
+    margin:8px 0;
+}
+
+}

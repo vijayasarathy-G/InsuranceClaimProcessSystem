@@ -1,0 +1,122 @@
+/* ===========================
+   DATA TABLE
+=========================== */
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  margin: 30px 0;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* ===========================
+   TABLE
+=========================== */
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.data-table thead {
+  background: #2563eb;
+  color: white;
+}
+
+.data-table thead th {
+  padding: 16px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+.data-table tbody td {
+  padding: 16px;
+  border-bottom: 1px solid #e5e7eb;
+  color: #334155;
+  font-size: 15px;
+}
+
+/* Zebra Rows */
+
+.data-table tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+/* Hover */
+
+.data-table tbody tr:hover {
+  background: #eff6ff;
+  transition: 0.3s;
+}
+
+/* ===========================
+   STATUS BADGES
+=========================== */
+
+.status-approved,
+.status-pending,
+.status-rejected {
+  padding: 6px 14px;
+  border-radius: 20px;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-approved {
+  background: #16a34a;
+}
+
+.status-pending {
+  background: #f59e0b;
+}
+
+.status-rejected {
+  background: #dc2626;
+}
+
+/* ===========================
+   ACTION BUTTONS
+=========================== */
+
+.action-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.action-btn:hover {
+  background: #1d4ed8;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.table-container{
+    overflow-x:auto;
+}
+
+.data-table{
+    min-width:650px;
+}
+
+}

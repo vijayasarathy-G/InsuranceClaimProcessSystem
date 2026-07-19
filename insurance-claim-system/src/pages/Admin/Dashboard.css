@@ -1,0 +1,157 @@
+/* ==========================================
+   ADMIN DASHBOARD - SLEEK ANALYTICS SYSTEM
+   ========================================== */
+
+.admin-dashboard {
+  padding: 40px;
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+
+.admin-dashboard h1 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.5px;
+}
+
+.admin-dashboard > p {
+  color: #64748b;
+  font-size: 15px;
+  margin: 0 0 35px 0;
+}
+
+/* ===== Cards Grid ===== */
+.admin-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.card {
+  border-radius: 20px;
+  padding: 25px;
+  color: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+  margin: 0 0 10px 0;
+  font-size: 12px;
+  font-weight: 700;
+  opacity: 0.9;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.card h1 {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 800;
+}
+
+/* Card gradients */
+.card.blue {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+}
+
+.card.purple {
+  background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+}
+
+.card.orange {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.card.green {
+  background: linear-gradient(135deg, #10b981, #047857);
+}
+
+.card.red {
+  background: linear-gradient(135deg, #ef4444, #b91c1c);
+}
+
+.card.dark {
+  background: linear-gradient(135deg, #475569, #1e293b);
+}
+
+/* ===== Recent Claims Table ===== */
+.recent-table {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  border: 1px solid #f1f5f9;
+}
+
+.recent-table h2 {
+  margin: 0 0 20px 0;
+  font-size: 20px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.recent-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.recent-table thead th {
+  text-align: left;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #64748b;
+  border-bottom: 2px solid #e2e8f0;
+  padding: 14px 16px;
+  background: #f8fafc;
+}
+
+.recent-table tbody td {
+  padding: 16px;
+  font-size: 14.5px;
+  color: #334155;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.recent-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.recent-table tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+.recent-table tbody td[colspan="4"] {
+  text-align: center;
+  color: #94a3b8;
+  padding: 30px;
+  font-style: italic;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .admin-dashboard {
+    padding: 20px;
+  }
+
+  .card h1 {
+    font-size: 28px;
+  }
+
+  .recent-table {
+    overflow-x: auto;
+    padding: 20px;
+  }
+}

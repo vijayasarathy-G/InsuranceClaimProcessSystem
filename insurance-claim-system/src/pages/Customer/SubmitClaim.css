@@ -1,0 +1,236 @@
+/* ==========================================
+   SUBMIT CLAIM PAGE
+========================================== */
+
+.submit-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:50px 20px;
+    background:linear-gradient(135deg,#dbeafe,#eef6ff,#f8fbff);
+}
+
+/* ==========================================
+   Card
+========================================== */
+
+.submit-card{
+    width:100%;
+    max-width:750px;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:45px;
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+    animation:slideUp .8s ease;
+}
+
+/* ==========================================
+   Heading
+========================================== */
+
+.submit-card h1{
+    text-align:center;
+    color:#1d4ed8;
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.submit-card p{
+    text-align:center;
+    color:#64748b;
+    margin-bottom:35px;
+    font-size:17px;
+}
+
+/* ==========================================
+   Form
+========================================== */
+
+.submit-card form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* ==========================================
+   Inputs
+========================================== */
+
+.submit-card select,
+.submit-card input,
+.submit-card textarea{
+
+    width:100%;
+    padding:16px 18px;
+    border:2px solid #dbeafe;
+    border-radius:12px;
+    font-size:16px;
+    background:#f8fbff;
+    transition:.3s;
+    color:#1e293b;
+
+}
+
+.submit-card select:focus,
+.submit-card input:focus,
+.submit-card textarea:focus{
+
+    border-color:#2563eb;
+    background:#fff;
+    box-shadow:0 0 0 5px rgba(37,99,235,.15);
+
+}
+
+.submit-card textarea{
+    resize:none;
+    min-height:130px;
+}
+
+/* ==========================================
+   File Upload
+========================================== */
+
+input[type="file"]{
+
+    background:white;
+    padding:12px;
+
+}
+
+input[type="file"]::file-selector-button{
+
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-right:15px;
+    transition:.3s;
+
+}
+
+input[type="file"]::file-selector-button:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* ==========================================
+   Button
+========================================== */
+
+.submit-card button{
+
+    margin-top:10px;
+    border:none;
+    padding:16px;
+    border-radius:12px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    color:white;
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+    transition:.3s;
+
+}
+
+.submit-card button:hover{
+
+    transform:translateY(-4px);
+    box-shadow:0 15px 25px rgba(37,99,235,.30);
+
+}
+
+/* ==========================================
+   Animation
+========================================== */
+
+@keyframes slideUp{
+
+from{
+
+opacity:0;
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:768px){
+
+.submit-card{
+
+padding:30px;
+
+}
+
+.submit-card h1{
+
+font-size:28px;
+
+}
+
+.submit-card p{
+
+font-size:15px;
+
+}
+
+.submit-card input,
+.submit-card select,
+.submit-card textarea{
+
+font-size:15px;
+
+}
+
+.submit-card button{
+
+font-size:16px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.submit-page{
+
+padding:20px;
+
+}
+
+.submit-card{
+
+padding:22px;
+border-radius:18px;
+
+}
+
+.submit-card h1{
+
+font-size:24px;
+
+}
+
+.submit-card button{
+
+padding:14px;
+
+}
+
+}

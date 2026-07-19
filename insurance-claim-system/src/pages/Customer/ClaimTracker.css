@@ -1,0 +1,191 @@
+/* ==========================================
+   CLAIM TRACKER PAGE - Sleek Pipeline Theme
+   ========================================== */
+
+.tracker-page {
+    min-height: 100vh;
+    padding: 40px;
+    background: #f8fafc;
+}
+
+.tracker-page h1 {
+    font-size: 34px;
+    color: #1e3a8a;
+    text-align: center;
+    margin-bottom: 8px;
+    font-weight: 800;
+}
+
+.tracker-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 35px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tracker-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.06);
+}
+
+.tracker-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.tracker-header h2 {
+    margin: 0;
+    font-size: 22px;
+    color: #0f172a;
+    font-weight: 800;
+}
+
+.tracker-details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    background: #f8fafc;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 25px;
+    border: 1px solid #f1f5f9;
+}
+
+.tracker-detail-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.tracker-detail-item .label {
+    font-size: 11px;
+    color: #94a3b8;
+    text-transform: uppercase;
+    font-weight: 750;
+    margin-bottom: 4px;
+}
+
+.tracker-detail-item .val {
+    font-size: 14.5px;
+    font-weight: 750;
+    color: #1e293b;
+}
+
+/* Timeline Pipeline */
+.timeline {
+    margin-top: 25px;
+    position: relative;
+    padding-left: 35px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 14px;
+    top: 5px;
+    bottom: 5px;
+    width: 4px;
+    background: #e2e8f0;
+    border-radius: 4px;
+}
+
+.timeline-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.circle {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 800;
+    position: absolute;
+    left: -35px;
+    z-index: 10;
+    border: 3px solid white;
+    box-shadow: 0 0 0 1px #cbd5e1;
+    transition: all 0.3s ease;
+}
+
+.circle.active {
+    box-shadow: 0 0 0 1px #2563eb;
+}
+
+.content {
+    margin-left: 15px;
+    text-align: left;
+}
+
+.content h4 {
+    margin: 0 0 4px;
+    font-size: 15px;
+    color: #0f172a;
+    font-weight: 700;
+}
+
+.content small {
+    display: block;
+    font-size: 13px;
+    color: #64748b;
+    line-height: 1.4;
+}
+
+/* Status Labels */
+.approved {
+    background: #dcfce7;
+    color: #15803d;
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-weight: 750;
+    font-size: 12px;
+    text-transform: uppercase;
+    border: 1px solid #bbf7d0;
+}
+
+.pending {
+    background: #fef3c7;
+    color: #b45309;
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-weight: 750;
+    font-size: 12px;
+    text-transform: uppercase;
+    border: 1px solid #fde68a;
+}
+
+.rejected {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-weight: 750;
+    font-size: 12px;
+    text-transform: uppercase;
+    border: 1px solid #fca5a5;
+}
+
+.no-claim {
+    text-align: center;
+    font-size: 18px;
+    padding: 60px;
+    color: #94a3b8;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02);
+}

@@ -1,0 +1,71 @@
+.sidebar {
+  width: 280px;
+  background: linear-gradient(180deg, #0f172a 0%, #1e1b4b 100%);
+  min-height: 100vh;
+  color: white;
+  padding: 35px 0;
+  box-shadow: 8px 0 25px rgba(15, 23, 42, 0.15);
+  flex-shrink: 0;
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.sidebar-title {
+  text-align: center;
+  margin-bottom: 45px;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  background: linear-gradient(90deg, #ffffff, #ffd700);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0 12px;
+}
+
+.sidebar-menu li {
+  padding: 0;
+  margin-bottom: 8px;
+}
+
+.sidebar-menu li a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 20px;
+  cursor: pointer;
+  color: #94a3b8;
+  text-decoration: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+}
+
+.sidebar-menu li a:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+  padding-left: 26px;
+  transform: translateX(4px);
+}
+
+.sidebar-menu li a.active {
+  background: rgba(255, 255, 255, 0.08);
+  border-left: 4px solid #ffd700;
+  color: #ffd700;
+  font-weight: 700;
+  box-shadow: inset 5px 0 15px rgba(255, 215, 0, 0.05);
+}
+
+.icon {
+  font-size: 18px;
+  transition: transform 0.2s ease;
+}
+
+.sidebar-menu li a:hover .icon {
+  transform: scale(1.15);
+}

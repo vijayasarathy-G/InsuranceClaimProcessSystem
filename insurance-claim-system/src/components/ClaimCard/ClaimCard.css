@@ -1,0 +1,129 @@
+/* ===========================
+   CLAIM CARD
+=========================== */
+
+.claim-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+  border-left: 6px solid #2563eb;
+  animation: pop .4s ease both;
+}
+
+.claim-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(0,0,0,0.13);
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.claim-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px dashed #e2e8f0;
+}
+
+.claim-header h2 {
+  color: #2563eb;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: .2px;
+}
+
+/* ===========================
+   DETAILS
+=========================== */
+
+.claim-details p {
+  margin: 10px 0;
+  color: #475569;
+  font-size: 15px;
+  display:flex;
+  justify-content:space-between;
+}
+
+.claim-details span {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+/* ===========================
+   STATUS BADGES
+=========================== */
+
+.status {
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.12);
+}
+
+.status.approved {
+  background: linear-gradient(135deg,#16a34a,#22c55e);
+}
+
+.status.pending {
+  background: linear-gradient(135deg,#f59e0b,#fbbf24);
+  animation: pulse 2s infinite;
+}
+
+.status.rejected {
+  background: linear-gradient(135deg,#dc2626,#ef4444);
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.claim-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 13px;
+  background: linear-gradient(135deg,#2563eb,#1d4ed8);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+
+.claim-btn:hover {
+  filter: brightness(1.08);
+  box-shadow: 0 10px 22px rgba(37,99,235,.35);
+  transform: translateY(-2px);
+}
+
+.claim-btn:active{
+  transform: translateY(0);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.claim-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+}
+
+.status{
+    align-self:flex-start;
+}
+
+}

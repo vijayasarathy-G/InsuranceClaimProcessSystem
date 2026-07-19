@@ -1,0 +1,248 @@
+/* ===========================
+   HOME PAGE
+=========================== */
+
+.home{
+    width:100%;
+    background:#f4f8fc;
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+
+.hero{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+    background:
+    linear-gradient(rgba(12,32,74,.82),rgba(37,99,235,.82)),
+    url("https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1500&q=80");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    max-width:850px;
+    color:#fff;
+    animation:fadeUp 1s ease;
+}
+
+.hero-content h1{
+    font-size:56px;
+    font-weight:700;
+    margin-bottom:25px;
+    line-height:1.2;
+    color:#fff;
+}
+
+.hero-content p{
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:35px;
+    color:#eef4ff;
+}
+
+/* ===========================
+   FEATURES
+=========================== */
+
+.features{
+    padding:80px 8%;
+    text-align:center;
+}
+
+.features h2{
+    font-size:38px;
+    color:#1e3a8a;
+    margin-bottom:50px;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.feature-card{
+    background:rgba(255,255,255,.9);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    padding:40px 30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.4s;
+    border:1px solid rgba(255,255,255,.4);
+}
+
+.feature-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 18px 35px rgba(37,99,235,.25);
+}
+
+.feature-card h3{
+    font-size:28px;
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.feature-card p{
+    color:#555;
+    font-size:17px;
+    line-height:1.6;
+}
+
+/* ===========================
+   POPULAR POLICIES
+=========================== */
+
+.popular{
+    padding:80px 8%;
+    background:#edf4ff;
+}
+
+.popular h2{
+    text-align:center;
+    font-size:38px;
+    color:#1e3a8a;
+    margin-bottom:50px;
+}
+
+.policy-list{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+/* ===========================
+   POLICY CARD
+=========================== */
+
+.policy-list .card,
+.policy-card{
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+    transition:.4s;
+    border-top:6px solid #2563eb;
+}
+
+.policy-list .card:hover,
+.policy-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 35px rgba(37,99,235,.20);
+}
+
+.policy-card h3{
+    color:#2563eb;
+    font-size:28px;
+    margin-bottom:18px;
+}
+
+.policy-card p{
+    margin:12px 0;
+    color:#555;
+    font-size:16px;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.hero button,
+.hero .btn{
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(135deg,#2563eb,#1e40af);
+    color:#fff;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.hero button:hover,
+.hero .btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 12px 25px rgba(37,99,235,.35);
+}
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+.hero{
+    height:80vh;
+}
+
+.hero-content h1{
+    font-size:42px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+    padding:25px;
+}
+
+.hero-content h1{
+    font-size:34px;
+}
+
+.features,
+.popular{
+    padding:60px 20px;
+}
+
+.feature-grid,
+.policy-list{
+    grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:480px){
+
+.hero-content h1{
+    font-size:28px;
+}
+
+.hero-content p{
+    font-size:16px;
+}
+
+.hero button{
+    width:100%;
+}
+
+}

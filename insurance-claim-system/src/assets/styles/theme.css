@@ -1,0 +1,39 @@
+.card{
+  background:var(--white,#fff);
+  border-radius:var(--radius,15px);
+  box-shadow:var(--shadow-md,0 10px 20px rgba(0,0,0,.1));
+  transition:transform var(--transition,.25s ease), box-shadow var(--transition,.25s ease);
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:var(--shadow-lg,0 15px 30px rgba(0,0,0,.15));
+}
+
+.btn-primary{
+  background:linear-gradient(135deg,var(--primary,#2563eb),var(--secondary,#1e40af));
+  color:#fff;
+  border:none;
+  border-radius:var(--radius-sm,8px);
+  padding:12px 20px;
+  font-weight:600;
+  cursor:pointer;
+  transition:transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+
+.btn-primary:hover{
+  transform:translateY(-2px);
+  box-shadow:0 8px 18px rgba(37,99,235,.35);
+  filter:brightness(1.05);
+}
+
+.btn-primary:active{
+  transform:translateY(0);
+}
+
+.table{
+  background:var(--white,#fff);
+  border-radius:var(--radius,15px);
+  overflow:hidden;
+  box-shadow:var(--shadow-sm,0 4px 12px rgba(0,0,0,.06));
+}

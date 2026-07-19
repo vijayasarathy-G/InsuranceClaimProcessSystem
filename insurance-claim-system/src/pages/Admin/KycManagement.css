@@ -1,0 +1,362 @@
+/* KycManagement.css - Premium split-pane layout styles */
+
+.kyc-management-page {
+    padding: 40px;
+    background: #f8fafc;
+    min-height: 100vh;
+}
+
+.page-header {
+    margin-bottom: 35px;
+}
+
+.page-header h1 {
+    font-size: 32px;
+    color: #0f172a;
+    font-weight: 800;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.5px;
+}
+
+.page-header p {
+    color: #64748b;
+    font-size: 16px;
+    margin: 0;
+}
+
+.table-container {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    min-width: 1100px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th {
+    background: #f8fafc;
+    padding: 18px 24px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1.5px solid #e2e8f0;
+}
+
+td {
+    padding: 20px 24px;
+    font-size: 14.5px;
+    color: #334155;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: middle;
+}
+
+tr:hover td {
+    background: #f8fafc;
+}
+
+.customer-name {
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.doc-number {
+    background: #f1f5f9;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-family: 'Fira Code', monospace;
+    font-size: 13px;
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.view-doc-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #eff6ff;
+    color: #2563eb;
+    border: 1px solid #bfdbfe;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 13.5px;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.view-doc-btn:hover {
+    background: #dbeafe;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.12);
+}
+
+/* Modal Split Layout styling */
+.kyc-preview-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(15, 23, 42, 0.65);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 20px;
+    animation: fadeIn 0.35s ease forwards;
+}
+
+.kyc-preview-card.split-layout {
+    background: white;
+    border-radius: 24px;
+    width: 100%;
+    max-width: 1100px;
+    height: 90vh;
+    max-height: 780px;
+    box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.3);
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    animation: scaleUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.preview-pane-left {
+    background: #f1f5f9;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border-right: 1px solid #e2e8f0;
+}
+
+.preview-pane-right {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: white;
+}
+
+.preview-pane-header {
+    padding: 20px 28px;
+    background: white;
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.preview-pane-header h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.close-preview-btn {
+    background: #f1f5f9;
+    border: none;
+    font-size: 16px;
+    color: #64748b;
+    cursor: pointer;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.close-preview-btn:hover {
+    background: #e2e8f0;
+    color: #0f172a;
+}
+
+/* Document frame / content container */
+.preview-pane-body {
+    flex: 1;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.doc-frame {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    background: white;
+}
+
+.doc-img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    background: white;
+}
+
+/* Review meta details card layout */
+.review-details-content {
+    flex: 1;
+    padding: 28px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.review-meta-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px dashed #f1f5f9;
+}
+
+.meta-label {
+    font-size: 13.5px;
+    color: #64748b;
+    font-weight: 500;
+}
+
+.meta-val {
+    font-size: 14.5px;
+    color: #0f172a;
+    font-weight: 700;
+}
+
+.meta-val.doc-code {
+    font-family: 'Fira Code', monospace;
+    background: #f1f5f9;
+    padding: 3px 8px;
+    border-radius: 6px;
+}
+
+.pane-divider {
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+    margin: 25px 0;
+}
+
+/* Remarks & CTA Buttons inside the modal */
+.review-decision-area {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.decision-label {
+    font-size: 14px;
+    font-weight: 700;
+    color: #334155;
+}
+
+.modal-remarks-textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 12px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    resize: none;
+    transition: border-color 0.2s;
+}
+
+.modal-remarks-textarea:focus {
+    border-color: #3b82f6;
+}
+
+.modal-action-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.modal-approve-btn {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #10b981;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.15);
+}
+
+.modal-approve-btn:hover {
+    background: #059669;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(16, 185, 129, 0.25);
+}
+
+.modal-reject-btn {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.15);
+}
+
+.modal-reject-btn:hover {
+    background: #dc2626;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(239, 68, 68, 0.25);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes scaleUp {
+    from { transform: scale(0.96); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* Responsive grid layout */
+@media (max-width: 868px) {
+    .kyc-preview-card.split-layout {
+        grid-template-columns: 1fr;
+        height: 95vh;
+        max-height: none;
+    }
+    .preview-pane-left {
+        height: 45%;
+        border-right: none;
+        border-bottom: 1px solid #e2e8f0;
+    }
+    .preview-pane-right {
+        height: 55%;
+    }
+}

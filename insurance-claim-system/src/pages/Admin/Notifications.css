@@ -1,0 +1,153 @@
+/* ==========================================
+   ADMIN NOTIFICATIONS
+========================================== */
+
+.notification-page{
+    min-height:100vh;
+    padding:40px;
+    background:linear-gradient(135deg,#eef5ff,#dbeafe,#f8fbff);
+}
+
+.notification-page h1{
+    text-align:center;
+    color:#1e3a8a;
+    font-size:36px;
+    margin-bottom:35px;
+}
+
+/* Form Card */
+
+.notification-card{
+    background:#fff;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+    margin-bottom:35px;
+}
+
+.notification-card h2{
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.notification-card form{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.notification-card input,
+.notification-card textarea{
+    padding:15px;
+    border:2px solid #dbeafe;
+    border-radius:12px;
+    font-size:16px;
+    outline:none;
+    transition:.3s;
+}
+
+.notification-card input:focus,
+.notification-card textarea:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 10px rgba(37,99,235,.2);
+}
+
+.notification-card textarea{
+    resize:none;
+}
+
+.notification-card button{
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:17px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.notification-card button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(37,99,235,.25);
+}
+
+/* Notification List */
+
+.notification-list{
+    margin-top:20px;
+}
+
+.notification-list h2{
+    color:#1e3a8a;
+    margin-bottom:20px;
+}
+
+.notify-box{
+    background:white;
+    border-left:6px solid #2563eb;
+    padding:22px;
+    margin-bottom:18px;
+    border-radius:12px;
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.notify-box:hover{
+    transform:translateY(-4px);
+}
+
+.notify-box h3{
+    color:#1e293b;
+    margin-bottom:10px;
+}
+
+.notify-box p{
+    color:#475569;
+    line-height:1.6;
+    margin-bottom:12px;
+}
+
+.notify-box small{
+    color:#64748b;
+    display:block;
+    margin-bottom:15px;
+}
+
+.delete-btn{
+    background:#ef4444;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.delete-btn:hover{
+    background:#dc2626;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.notification-page{
+    padding:20px;
+}
+
+.notification-page h1{
+    font-size:28px;
+}
+
+.notification-card{
+    padding:20px;
+}
+
+.notify-box{
+    padding:18px;
+}
+
+}

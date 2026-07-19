@@ -1,0 +1,114 @@
+/* ===========================
+   POLICY CARD
+=========================== */
+
+.policy-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+  border: 1px solid #e5e7eb;
+  animation: pop .4s ease both;
+}
+
+.policy-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.13);
+  border-color: #93c5fd;
+}
+
+/* ===========================
+   TITLE
+=========================== */
+
+.policy-card h2 {
+  color: #2563eb;
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px dashed #e2e8f0;
+}
+
+/* ===========================
+   DETAILS
+=========================== */
+
+.policy-details {
+  margin-bottom: 22px;
+}
+
+.policy-details p {
+  margin: 12px 0;
+  color: #475569;
+  font-size: 15px;
+  display:flex;
+  justify-content:space-between;
+}
+
+.policy-details span {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.policy-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.policy-buttons button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+
+/* View Button */
+
+.view-btn {
+  background: #eef2ff;
+  color: #2563eb;
+}
+
+.view-btn:hover {
+  background: #e0e7ff;
+  transform: translateY(-2px);
+}
+
+/* Buy Button */
+
+.buy-btn {
+  background: linear-gradient(135deg,#16a34a,#22c55e);
+  color: white;
+}
+
+.buy-btn:hover {
+  box-shadow: 0 10px 22px rgba(22,163,74,.35);
+  transform: translateY(-2px);
+}
+
+.policy-buttons button:active{
+  transform: translateY(0);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 768px) {
+
+  .policy-buttons {
+    flex-direction: column;
+  }
+
+}

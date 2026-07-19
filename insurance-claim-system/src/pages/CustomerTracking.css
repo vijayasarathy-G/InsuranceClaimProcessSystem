@@ -1,0 +1,193 @@
+/* ==========================================
+   CUSTOMER TRACKING TIMELINE - CSS
+   ========================================== */
+
+.tracking-page {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.tracking-page h1 {
+    font-size: 32px;
+    color: var(--dark);
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.tracking-subtitle {
+    text-align: center;
+    color: var(--slate);
+    font-size: 15px;
+    margin-bottom: 40px;
+}
+
+.tracking-list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.tracking-card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--border);
+    transition: all 0.3s ease;
+}
+
+.tracking-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-xl);
+}
+
+.card-header-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1.5px solid var(--bg-main);
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card-header-main h3 {
+    margin: 0;
+    font-size: 18px;
+    color: var(--dark);
+}
+
+.claim-type-lbl {
+    font-size: 14px;
+    color: var(--slate);
+    margin: 4px 0 0 0;
+}
+
+.claim-amount-lbl {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+/* 6-Stage Timeline Layout */
+.timeline-stages {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    margin-top: 30px;
+    padding-bottom: 10px;
+}
+
+/* Connector Line behind steps */
+.timeline-stages::before {
+    content: "";
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    right: 20px;
+    height: 4px;
+    background: #e2e8f0;
+    z-index: 1;
+}
+
+.stage-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    z-index: 2;
+    text-align: center;
+}
+
+.stage-icon-circle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: white;
+    border: 3px solid #cbd5e1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 750;
+    transition: all 0.3s ease;
+    color: #94a3b8;
+}
+
+.stage-step.active .stage-icon-circle {
+    border-color: var(--primary);
+    background: var(--primary-light);
+    color: var(--primary);
+    box-shadow: 0 0 0 5px rgba(37, 99, 235, 0.15);
+}
+
+.stage-step.completed .stage-icon-circle {
+    border-color: var(--success);
+    background: var(--success-light);
+    color: var(--success);
+}
+
+.stage-label {
+    margin-top: 12px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #64748b;
+    max-width: 110px;
+}
+
+.stage-step.active .stage-label {
+    color: var(--primary);
+}
+
+.stage-step.completed .stage-label {
+    color: var(--success);
+}
+
+.stage-time {
+    font-size: 10px;
+    color: #94a3b8;
+    margin-top: 4px;
+}
+
+/* Remarks section */
+.tracking-remarks-box {
+    margin-top: 25px;
+    padding: 16px 20px;
+    background: var(--bg-main);
+    border-radius: 12px;
+    border-left: 4px solid var(--primary);
+    font-size: 13.5px;
+    color: var(--slate);
+    line-height: 1.5;
+}
+
+@media (max-width: 850px) {
+    .timeline-stages {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding-left: 20px;
+    }
+    
+    .timeline-stages::before {
+        top: 0;
+        bottom: 0;
+        left: 20px;
+        width: 4px;
+        height: auto;
+    }
+    
+    .stage-step {
+        flex-direction: row;
+        text-align: left;
+        gap: 15px;
+        width: 100%;
+    }
+    
+    .stage-label {
+        margin-top: 0;
+        max-width: none;
+    }
+}

@@ -1,0 +1,442 @@
+/* ==========================================
+   CLAIM HISTORY - PREMIUM DASHBOARD STYLE
+   ========================================== */
+
+.history-page {
+    min-height: 100vh;
+    padding: 40px;
+    background: #f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.history-card {
+    width: 100%;
+    max-width: 1200px;
+    background: white;
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* Header styling */
+.history-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.history-header h1 {
+    font-size: 34px;
+    font-weight: 800;
+    color: #1e3a8a;
+    margin-bottom: 8px;
+}
+
+.history-header p {
+    color: #64748b;
+    font-size: 16px;
+    margin: 0;
+}
+
+/* Metrics Cards Header */
+.claim-metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.metric-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.03);
+}
+
+.metric-card.border-approved {
+    border-left: 5px solid #10b981;
+}
+
+.metric-card.border-pending {
+    border-left: 5px solid #f59e0b;
+}
+
+.metric-label {
+    font-size: 12px;
+    color: #94a3b8;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+}
+
+.metric-val {
+    font-size: 24px;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.text-approved {
+    color: #10b981 !important;
+}
+
+.text-pending {
+    color: #f59e0b !important;
+}
+
+/* Table Responsive Layout */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.table-responsive table {
+    width: 100%;
+    min-width: 1000px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+thead {
+    background: #f1f5f9;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+thead th {
+    padding: 16px 20px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #475569;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+tbody tr {
+    background: white;
+    border-bottom: 1px solid #f1f5f9;
+    transition: background 0.2s ease;
+}
+
+tbody tr:hover {
+    background: #f8fafc;
+}
+
+tbody td {
+    padding: 16px 20px;
+    font-size: 14.5px;
+    color: #334155;
+    vertical-align: middle;
+}
+
+.claim-table-reason {
+    max-width: 150px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Priority Badges */
+.priority-badge {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.priority-badge.high {
+    background: #ffe4e6;
+    color: #e11d48;
+}
+
+.priority-badge.medium {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.priority-badge.low {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+/* Verification Status Badges */
+.verification-badge {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.verification-badge.verified {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.verification-badge.notverified {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+/* Dynamic Action Buttons */
+.claim-attachment-btn {
+    background: none;
+    border: none;
+    color: #2563eb;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 13px;
+    text-align: left;
+    max-width: 120px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    padding: 0;
+}
+
+.claim-attachment-btn:hover {
+    text-decoration: underline;
+}
+
+.claim-details-btn {
+    background: #1e3a8a;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.claim-details-btn:hover {
+    background: #2563eb;
+    transform: translateY(-1px);
+}
+
+/* AUDIT MODAL */
+.claim-audit-modal {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.audit-header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    padding: 25px 30px;
+    color: white;
+}
+
+.audit-header h2 {
+    font-size: 22px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.audit-subtitle {
+    font-size: 12px;
+    color: #bfdbfe;
+    display: block;
+    margin-top: 4px;
+}
+
+.audit-detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.audit-detail-row span {
+    font-size: 13px;
+    color: #64748b;
+    font-weight: 500;
+}
+
+.audit-detail-row strong {
+    font-size: 14.5px;
+    color: #1e293b;
+    font-weight: 700;
+}
+
+.audit-remarks-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.audit-remarks-box h4 {
+    font-size: 12px;
+    color: #475569;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin: 0 0 6px;
+}
+
+.audit-remarks-box p {
+    font-size: 14px;
+    color: #334155;
+    line-height: 1.5;
+    margin: 0;
+    font-style: italic;
+}
+
+/* Stepper Timeline */
+.audit-timeline {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #f1f5f9;
+}
+
+.audit-timeline h4 {
+    font-size: 12px;
+    color: #475569;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin: 0 0 15px;
+}
+
+.timeline-steps {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.timeline-steps::before {
+    content: "";
+    position: absolute;
+    top: 6px;
+    left: 10%;
+    width: 80%;
+    height: 3px;
+    background: #e2e8f0;
+    z-index: 1;
+}
+
+.timeline-steps .step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    z-index: 2;
+    text-align: center;
+}
+
+.timeline-steps .step .dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #cbd5e1;
+    border: 3px solid white;
+    box-shadow: 0 0 0 1px #cbd5e1;
+    margin-bottom: 8px;
+}
+
+.timeline-steps .step .label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #94a3b8;
+    text-transform: uppercase;
+}
+
+.timeline-steps .step .date {
+    font-size: 10px;
+    color: #cbd5e1;
+    margin-top: 2px;
+}
+
+/* Active stepper states */
+.timeline-steps .step.active .dot {
+    background: #2563eb;
+    box-shadow: 0 0 0 1px #2563eb;
+}
+
+.timeline-steps .step.active .label {
+    color: #1e3a8a;
+}
+
+.timeline-steps .step.active .date {
+    color: #64748b;
+}
+
+/* Empty State */
+.empty {
+    text-align: center;
+    padding: 50px !important;
+    color: #94a3b8;
+    font-size: 15px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .history-page {
+        padding: 20px;
+    }
+
+    .history-card {
+        padding: 20px;
+    }
+
+    .history-header h1 {
+        font-size: 26px;
+    }
+
+    .timeline-steps {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .timeline-steps::before {
+        display: none;
+    }
+
+    .timeline-steps .step {
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+        text-align: left;
+    }
+
+    .timeline-steps .step .dot {
+        margin-bottom: 0;
+    }
+}
+
+.claim-delete-btn {
+    background: #dc2626;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.claim-delete-btn:hover {
+    background: #b91c1c;
+    transform: translateY(-1px);
+}
+
+.claim-delete-btn:active {
+    transform: scale(0.97);
+}

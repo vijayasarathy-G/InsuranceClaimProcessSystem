@@ -1,0 +1,127 @@
+/* ==========================================
+   CUSTOMER NOTIFICATIONS
+========================================== */
+
+.customer-notification-page{
+    min-height:100vh;
+    padding:40px;
+    background:linear-gradient(135deg,#eef5ff,#dbeafe,#f8fbff);
+}
+
+.customer-notification-page h1{
+    text-align:center;
+    font-size:36px;
+    color:#1e3a8a;
+    margin-bottom:35px;
+}
+
+/* Empty */
+
+.empty-box{
+    background:#fff;
+    padding:50px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.empty-box h2{
+    color:#64748b;
+}
+
+/* Notification Card */
+
+.notification-card{
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    margin-bottom:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.notification-card:hover{
+    transform:translateY(-5px);
+}
+
+.notification-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.notification-header h2{
+    color:#1e293b;
+}
+
+.badge{
+    background:#ef4444;
+    color:#fff;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.notification-card p{
+    color:#475569;
+    line-height:1.6;
+    margin-bottom:15px;
+}
+
+.notification-card small{
+    color:#64748b;
+    display:block;
+    margin-bottom:15px;
+}
+
+.unread{
+    border-left:6px solid #2563eb;
+}
+
+.read{
+    border-left:6px solid #10b981;
+    opacity:.9;
+}
+
+.read-btn{
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+    color:#fff;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.read-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 18px rgba(37,99,235,.25);
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.customer-notification-page{
+    padding:20px;
+}
+
+.customer-notification-page h1{
+    font-size:28px;
+}
+
+.notification-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+}
+
+.notification-card{
+    padding:20px;
+}
+
+}

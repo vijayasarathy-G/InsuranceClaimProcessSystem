@@ -1,0 +1,19 @@
+# Node.js
+**/node_modules/
+**/build/
+**/dist/
+.npm
+npm-debug.log*
+
+# .NET / Visual Studio
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# System / OS
+.DS_Store
+Thumbs.db

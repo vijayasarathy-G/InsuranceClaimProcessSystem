@@ -1,0 +1,913 @@
+/* ==========================================================================
+   Premium Design System: Profile Page CSS
+   ========================================================================== */
+
+/* Layout & Containers */
+.profile-container {
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: #1e293b;
+    box-sizing: border-box;
+    animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Banner Header */
+.profile-banner-header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    border-radius: 20px;
+    padding: 40px;
+    color: #ffffff;
+    box-shadow: 0 10px 30px rgba(30, 58, 138, 0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+.profile-banner-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 60%);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.banner-content h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+    letter-spacing: -0.5px;
+}
+
+.banner-content p {
+    font-size: 16px;
+    opacity: 0.9;
+    margin: 0;
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+/* Main Grid Layout */
+.profile-main-layout {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+/* ==========================================================================
+   Sidebar Card Component
+   ========================================================================== */
+.profile-sidebar-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-sidebar-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+}
+
+.avatar-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.avatar-wrapper {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 4px solid #ffffff;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.avatar-wrapper.editable {
+    cursor: pointer;
+}
+
+.avatar-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.avatar-initial {
+    color: #ffffff;
+    font-size: 54px;
+    font-weight: 700;
+}
+
+.avatar-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 23, 42, 0.6);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    font-size: 13px;
+    font-weight: 600;
+    gap: 6px;
+}
+
+.avatar-wrapper:hover .avatar-overlay {
+    opacity: 1;
+}
+
+.camera-icon {
+    font-size: 20px;
+}
+
+.profile-sidebar-card h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 8px 0;
+}
+
+.role-badge {
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 50px;
+    margin: 0 0 12px 0;
+    border: 1px solid #dbeafe;
+}
+
+.customer-id-badge {
+    background: #f1f5f9;
+    color: #475569;
+    font-family: 'Fira Code', 'Courier New', monospace;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 6px;
+    margin: 0 0 12px 0;
+    border: 1px solid #cbd5e1;
+    display: inline-block;
+}
+
+.email-text {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0;
+    word-break: break-all;
+}
+
+.divider {
+    width: 100%;
+    border: 0;
+    height: 1px;
+    background: #e2e8f0;
+    margin: 25px 0;
+}
+
+.sidebar-security-section {
+    width: 100%;
+    text-align: left;
+}
+
+.sidebar-security-section h3,
+.recent-activity-section h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #334155;
+    margin: 0 0 15px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.section-title-icon {
+    color: #64748b;
+}
+
+.change-pass-btn {
+    width: 100%;
+    padding: 12px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #475569;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+}
+
+.change-pass-btn:hover {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+    color: #1e293b;
+    transform: translateY(-1px);
+}
+
+.btn-icon {
+    font-size: 14px;
+}
+
+/* Recent Activity Timeline */
+.recent-activity-section {
+    width: 100%;
+    text-align: left;
+}
+
+.timeline {
+    position: relative;
+    padding-left: 20px;
+    border-left: 2px solid #e2e8f0;
+    margin-left: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.timeline-item {
+    position: relative;
+}
+
+.timeline-icon {
+    position: absolute;
+    left: -27px;
+    top: 4px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #3b82f6;
+    border: 3px solid #ffffff;
+    box-shadow: 0 0 0 2px #3b82f6;
+}
+
+.timeline-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.activity-title {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 0;
+}
+
+.activity-time {
+    font-size: 11px;
+    color: #94a3b8;
+    margin: 0;
+}
+
+/* ==========================================================================
+   Details Cards Components
+   ========================================================================== */
+.profile-details-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.details-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(226, 232, 240, 0.8);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.details-card:hover {
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 25px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.section-icon {
+    font-size: 22px;
+}
+
+/* Icon Palette colors */
+.text-blue { color: #2563eb; }
+.text-orange { color: #ea580c; }
+.text-green { color: #16a34a; }
+.text-indigo { color: #4f46e5; }
+.text-purple { color: #7c3aed; }
+
+/* Responsive Grid inside Cards */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 25px;
+}
+
+.full-width-field {
+    grid-column: span 2;
+}
+
+.form-group-profile {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    text-align: left;
+}
+
+.form-group-profile label {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #475569;
+}
+
+.form-group-profile input,
+.form-group-profile select {
+    padding: 13px 16px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #334155;
+    background: #ffffff;
+    border: 1px solid #d2d6dc;
+    transition: all 0.2s ease;
+    outline: none;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Status styles for fields */
+.readonly-input {
+    background: #f8fafc;
+    border-color: #e2e8f0;
+    color: #64748b;
+    pointer-events: none;
+}
+
+.disabled-bg {
+    background: #f1f5f9;
+}
+
+.editable-input {
+    border-color: #cbd5e1;
+    background: #ffffff;
+}
+
+.editable-input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    color: #0f172a;
+}
+
+.font-mono {
+    font-family: 'Fira Code', 'Courier New', monospace;
+    font-size: 14px;
+}
+
+/* Badge Layout */
+.badge-container {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    min-height: 48px;
+}
+
+.status-badge {
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+.active-badge {
+    background: #dcfce7;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+}
+
+/* ==========================================================================
+   Documents Card Styles
+   ========================================================================== */
+.document-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.document-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    transition: all 0.2s ease;
+}
+
+.document-item:hover {
+    background: #f1f5f9;
+    border-color: #cbd5e1;
+    transform: translateX(4px);
+}
+
+.doc-info-block {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.pdf-icon {
+    font-size: 32px;
+    color: #ef4444;
+}
+
+.doc-name {
+    font-size: 14.5px;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 0 0 2px 0;
+}
+
+.doc-size {
+    font-size: 12px;
+    color: #64748b;
+    margin: 0;
+}
+
+.doc-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.doc-btn {
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.view-btn {
+    background: #ffffff;
+    color: #3b82f6;
+    border-color: #cbd5e1;
+}
+
+.view-btn:hover {
+    background: #eff6ff;
+    border-color: #3b82f6;
+}
+
+.download-btn {
+    background: #3b82f6;
+    color: #ffffff;
+}
+
+.download-btn:hover {
+    background: #2563eb;
+}
+
+/* ==========================================================================
+   Preferences Card Styles
+   ========================================================================== */
+.preferences-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.preference-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.preference-item:not(:last-child) {
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 20px;
+}
+
+.pref-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #0f172a;
+    margin: 0 0 4px 0;
+    text-align: left;
+}
+
+.pref-desc {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0;
+    text-align: left;
+    max-width: 500px;
+    line-height: 1.5;
+}
+
+/* Custom CSS Toggle Switch */
+.toggle-switch {
+    width: 52px;
+    height: 28px;
+    border-radius: 50px;
+    background: #cbd5e1;
+    position: relative;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    padding: 0;
+    outline: none;
+}
+
+.toggle-switch.active {
+    background: #10b981;
+}
+
+.toggle-switch.disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.toggle-slider {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.toggle-switch.active .toggle-slider {
+    transform: translateX(24px);
+}
+
+/* ==========================================================================
+   Action Buttons Bottom Panel
+   ========================================================================== */
+.action-buttons-panel {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.profile-action-btn {
+    padding: 14px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.profile-action-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.edit-profile-btn {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.edit-profile-btn:hover {
+    background: #1d4ed8;
+}
+
+.save-changes-btn {
+    background: #10b981;
+    color: #ffffff;
+}
+
+.save-changes-btn:hover {
+    background: #059669;
+}
+
+.cancel-btn {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+}
+
+.cancel-btn:hover {
+    background: #e2e8f0;
+    color: #1e293b;
+}
+
+/* ==========================================================================
+   Modal Components (Password, Doc Preview)
+   ========================================================================== */
+.profile-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(15, 23, 42, 0.6);
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.3s ease forwards;
+}
+
+.profile-modal-card {
+    background: #ffffff;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 500px;
+    padding: 35px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+    border: 1px solid #e2e8f0;
+    animation: scaleUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.doc-preview-card {
+    max-width: 600px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.modal-header h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+}
+
+.close-modal-btn {
+    background: transparent;
+    border: none;
+    color: #64748b;
+    font-size: 18px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.close-modal-btn:hover {
+    color: #0f172a;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.modal-btn-cancel {
+    padding: 10px 20px;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.modal-btn-cancel:hover {
+    background: #e2e8f0;
+    color: #0f172a;
+}
+
+.modal-btn-save {
+    padding: 10px 20px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+}
+
+.modal-btn-save:hover {
+    background: #1d4ed8;
+}
+
+/* Document Mock Preview Content */
+.doc-preview-body {
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.mock-pdf-file {
+    background: #f8fafc;
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+    padding: 30px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.huge-pdf-icon {
+    font-size: 64px;
+    color: #ef4444;
+}
+
+.mock-pdf-file h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.file-verified-badge {
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.mock-lines {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.mock-lines .line {
+    height: 8px;
+    background: #e2e8f0;
+    border-radius: 4px;
+}
+
+.mock-lines .line.long { width: 90%; }
+.mock-lines .line.medium { width: 70%; }
+.mock-lines .line.short { width: 40%; }
+
+/* ==========================================================================
+   Animations
+   ========================================================================== */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes scaleUp {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ==========================================================================
+   Responsive Adaptability (Media Queries)
+   ========================================================================== */
+
+/* Tablet & Smaller Desktops */
+@media (max-width: 1024px) {
+    .profile-main-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .profile-sidebar-card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .full-width-field {
+        grid-column: span 1;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 768px) {
+    .profile-banner-header {
+        padding: 25px;
+    }
+
+    .banner-content h1 {
+        font-size: 26px;
+    }
+
+    .banner-content p {
+        font-size: 14px;
+    }
+
+    .details-card {
+        padding: 20px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .full-width-field {
+        grid-column: span 1;
+    }
+
+    .document-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .doc-actions {
+        width: 100%;
+    }
+
+    .doc-actions button {
+        flex: 1;
+        justify-content: center;
+    }
+
+    .action-buttons-panel {
+        flex-direction: column-reverse;
+        width: 100%;
+    }
+
+    .profile-action-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}

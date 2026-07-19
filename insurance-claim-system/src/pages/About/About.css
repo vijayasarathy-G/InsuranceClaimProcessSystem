@@ -1,0 +1,168 @@
+/* ==========================================
+   ABOUT PAGE
+========================================== */
+
+.about{
+    min-height:100vh;
+    padding:80px 8%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:
+    linear-gradient(rgba(16,37,77,.88),rgba(37,99,235,.88)),
+    url("https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+}
+
+/* Main Heading */
+
+.about h1{
+    color:#ffffff;
+    font-size:52px;
+    margin-bottom:25px;
+    letter-spacing:1px;
+    animation:slideDown 1s ease;
+}
+
+/* Description */
+
+.about > p{
+    max-width:850px;
+    color:#f1f5f9;
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:50px;
+}
+
+/* About Card */
+
+.about-box{
+    width:100%;
+    max-width:900px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.25);
+    border-radius:25px;
+    padding:45px;
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+    transition:.4s;
+}
+
+.about-box:hover{
+    transform:translateY(-8px);
+    box-shadow:0 25px 50px rgba(37,99,235,.35);
+}
+
+/* Mission */
+
+.about-box h2{
+    color:#ffffff;
+    font-size:34px;
+    margin-bottom:20px;
+}
+
+.about-box p{
+    color:#e2e8f0;
+    font-size:19px;
+    line-height:1.8;
+}
+
+/* Extra Feature Boxes */
+
+.extra-features-div{
+    display:block;
+    margin-top:35px;
+    padding:18px;
+    background:rgba(255,255,255,.18);
+    border-radius:15px;
+    color:#ffffff;
+    font-size:17px;
+    font-weight:600;
+}
+
+/* Animation */
+
+@keyframes slideDown{
+
+    from{
+        opacity:0;
+        transform:translateY(-40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+.about h1{
+    font-size:42px;
+}
+
+.about>p{
+    font-size:18px;
+}
+
+.about-box{
+    padding:35px;
+}
+
+}
+
+@media(max-width:768px){
+
+.about{
+    padding:60px 20px;
+}
+
+.about h1{
+    font-size:34px;
+}
+
+.about>p{
+    font-size:17px;
+}
+
+.about-box h2{
+    font-size:28px;
+}
+
+.about-box p{
+    font-size:17px;
+}
+
+.about-box::after{
+    font-size:15px;
+    line-height:1.6;
+}
+
+}
+
+@media(max-width:480px){
+
+.about h1{
+    font-size:28px;
+}
+
+.about>p{
+    font-size:16px;
+}
+
+.about-box{
+    padding:25px;
+}
+
+.about-box h2{
+    font-size:24px;
+}
+
+}

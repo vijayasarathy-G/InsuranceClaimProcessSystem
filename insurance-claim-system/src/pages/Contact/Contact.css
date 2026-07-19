@@ -1,0 +1,186 @@
+/* ==========================================
+   CONTACT PAGE
+========================================== */
+
+.contact-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:60px 20px;
+    background:
+    linear-gradient(rgba(20,40,90,.85),rgba(37,99,235,.85)),
+    url("https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+}
+
+/* Contact Card */
+
+.contact-card{
+    width:100%;
+    max-width:750px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:25px;
+    padding:45px;
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+    animation:fadeUp .8s ease;
+}
+
+/* Heading */
+
+.contact-card h1{
+    text-align:center;
+    color:#ffffff;
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.contact-card p{
+    text-align:center;
+    color:#e5e7eb;
+    font-size:18px;
+    margin-bottom:35px;
+    line-height:1.6;
+}
+
+/* Contact Information */
+
+.contact-info{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:18px;
+    margin-bottom:35px;
+}
+
+.info{
+    background:rgba(255,255,255,.18);
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:15px;
+    padding:18px;
+    text-align:center;
+    color:#ffffff;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.info:hover{
+    transform:translateY(-5px);
+    background:rgba(255,255,255,.28);
+}
+
+/* Form */
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+form input,
+form textarea{
+    width:100%;
+    padding:16px 20px;
+    border:none;
+    border-radius:14px;
+    font-size:16px;
+    background:rgba(255,255,255,.92);
+    color:#1f2937;
+    transition:.3s;
+}
+
+form input::placeholder,
+form textarea::placeholder{
+    color:#6b7280;
+}
+
+form input:focus,
+form textarea:focus{
+    background:#ffffff;
+    box-shadow:0 0 0 3px rgba(37,99,235,.25);
+}
+
+/* Button */
+
+form button{
+    background:linear-gradient(135deg,#2563eb,#1e40af);
+    color:#fff;
+    border:none;
+    border-radius:14px;
+    padding:16px;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+form button:hover{
+    transform:translateY(-4px);
+    box-shadow:0 15px 25px rgba(37,99,235,.35);
+}
+
+/* Animation */
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.contact-card{
+    padding:30px 20px;
+}
+
+.contact-card h1{
+    font-size:32px;
+}
+
+.contact-card p{
+    font-size:16px;
+}
+
+.contact-info{
+    grid-template-columns:1fr;
+}
+
+.info{
+    font-size:15px;
+}
+
+form button{
+    font-size:16px;
+}
+
+}
+
+@media(max-width:480px){
+
+.contact-page{
+    padding:30px 15px;
+}
+
+.contact-card{
+    border-radius:18px;
+}
+
+.contact-card h1{
+    font-size:28px;
+}
+
+}

@@ -1,0 +1,87 @@
+.admin-sidebar {
+    width: 260px;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #0f172a 0%, #1e1b4b 100%);
+    color: white;
+    padding: 35px 0;
+    position: sticky;
+    top: 0;
+    box-shadow: 8px 0 25px rgba(15, 23, 42, 0.15);
+    flex-shrink: 0;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.admin-title {
+    text-align: center;
+    margin-bottom: 45px;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    background: linear-gradient(90deg, #ffffff, #ffd700);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.admin-menu {
+    list-style: none;
+    padding: 0 12px;
+    margin: 0;
+}
+
+.admin-menu li {
+    margin-bottom: 8px;
+}
+
+.admin-menu li a {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    color: #94a3b8;
+    padding: 14px 20px;
+    border-radius: 12px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.admin-menu li a:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    padding-left: 26px;
+    transform: translateX(4px);
+}
+
+.admin-menu li a.active {
+    background: rgba(255, 255, 255, 0.08);
+    border-left: 4px solid #ffd700;
+    color: #ffd700;
+    font-weight: 700;
+    box-shadow: inset 5px 0 15px rgba(255, 215, 0, 0.05);
+}
+
+.icon {
+    font-size: 18px;
+    transition: transform 0.2s ease;
+}
+
+.admin-menu li a:hover .icon {
+    transform: scale(1.15);
+}
+
+@media(max-width:900px) {
+    .admin-sidebar {
+        width: 220px;
+    }
+
+    .admin-title {
+        font-size: 22px;
+    }
+
+    .admin-menu li a {
+        font-size: 14px;
+        padding: 12px 15px;
+    }
+}
